@@ -6,8 +6,8 @@ asking for five more minutes of sleep.
 """
 
 LINE = (
-    "Please, alarm, five more minutes: I finally fell asleep counting "
-    "sheep, and now one of them is missing."
+    "Five more minutes—I dreamed I woke up early, and I need to stay "
+    "asleep long enough to apologize to that liar."
 )
 
 
